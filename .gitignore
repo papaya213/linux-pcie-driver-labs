@@ -1,0 +1,6 @@
+.git/
+.claude/
+*.bak
+build/
+*.iso
+*.qcow2
